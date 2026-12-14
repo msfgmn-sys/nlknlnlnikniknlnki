@@ -1,0 +1,6 @@
+{
+  "name": "Moody AI",
+  "description": "منصة ذكاء اصطناعي مستقلة وسريعة للدردشة الذكية باللغتين العربية والإنجليزية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
